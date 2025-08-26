@@ -23,7 +23,7 @@ We aim to create software and services that solve real problems — efficiently 
 ## 📬 Contact
 
 Have questions, ideas, or want to collaborate?  
-📩 Reach us at **[1one@lvcq.xyz](mailto:1one@lvcq.xyz)**
+📩 Reach us at **[hello@1one.at](mailto:hello@1one.at)**
 
 ---
 
