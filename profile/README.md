@@ -7,9 +7,36 @@
 ## 🚀 What's Coming
 
 - 🛠️ Useful scripts and automation tools  
-- 🌐 Web and microservices for real-world use  
 - 📦 Open source projects and libraries  
 - 📚 Documentation, guides, and resources
+
+---
+
+## 🔹 Looking Glass
+
+**Status:** Currently in development  
+
+**What it is:** Looking Glass is a network visualization and diagnostics tool designed to give developers and sysadmins insight into network paths, routing, and connectivity.  
+
+**Features:**  
+- Trace routes between servers and endpoints  
+- Visualize network hops and latency  
+- Quick access to real-time network statistics  
+- Open-source and extendable for custom checks  
+
+---
+
+## 🔹 Speedtest
+
+**Status:** Currently in development (Locations: Falkenstein, Saxony and Bühl, Baden-Württemberg)  
+
+**What it is:** A local Speedtest platform built for accurate, high-speed network testing within specific regions.  
+
+**Features:**  
+- Measure upload and download speeds  
+- Low-latency ping tests  
+- Server selection optimized for local testing  
+- Designed for best connectivity in targeted locations  
 
 ---
 
